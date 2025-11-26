@@ -1644,9 +1644,9 @@ static void SetEntryPoint(flutter::Settings* settings, NSString* entrypoint, NSS
 
 - (void)registerViewFactory:(NSObject<FlutterPlatformViewFactory>*)factory
                      withId:(NSString*)factoryId {
-  [self registerViewFactory:factory
-                                withId:factoryId
-      gestureRecognizersBlockingPolicy:FlutterPlatformViewGestureRecognizersBlockingPolicyEager];
+    [self registerViewFactory:factory
+                       withId:factoryId
+gestureRecognizersBlockingPolicy:FlutterPlatformViewGestureRecognizersBlockingPolicyHitTest];
 }
 
 - (void)registerViewFactory:(NSObject<FlutterPlatformViewFactory>*)factory
